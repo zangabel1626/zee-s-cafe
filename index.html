@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Zee's Cafe</title>
+    <meta
+      name="description"
+      content="Zee's Cafe is a cozy neighborhood spot in Umm Al Quwain for espresso, pastries, and thoughtful bites."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient">
+      <span class="orb orb-sienna"></span>
+      <span class="orb orb-sage"></span>
+      <span class="orb orb-cream"></span>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#top">
+          <span class="brand-mark">ZC</span>
+          <span class="brand-text">Zee's Cafe</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">
+          <span class="sr-only">Toggle menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#order">Order</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn-primary" href="#order">Order Ahead</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Cozy • Modern • Neighborhood cafe</p>
+            <h1>Slow mornings, thoughtful coffee, and a table waiting for you.</h1>
+            <p>
+              Zee's Cafe is a warm, modern spot in Umm Al Quwain serving espresso classics,
+              seasonal pastries, and comfort-first bites.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#menu">View Menu</a>
+              <a class="btn btn-ghost" href="#contact">Find Us</a>
+            </div>
+            <div class="hero-highlights">
+              <div>
+                <span class="highlight-title">Pickup Ready</span>
+                <span class="highlight-text">Order via WhatsApp</span>
+              </div>
+              <div>
+                <span class="highlight-title">Locally Roasted</span>
+                <span class="highlight-text">Small-batch beans</span>
+              </div>
+              <div>
+                <span class="highlight-title">Open Daily</span>
+                <span class="highlight-text">7:00 AM – 6:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card">
+              <div class="hero-card-top">
+                <span>Featured Drink</span>
+                <span class="tag">House Favorite</span>
+              </div>
+              <h2>Cinnamon Maple Latte</h2>
+              <p>Silky espresso, house maple syrup, cinnamon cream, and a whisper of sea salt.</p>
+              <div class="hero-card-foot">
+                <span>AED —</span>
+                <a href="#order">Order now</a>
+              </div>
+            </div>
+            <div class="hero-figure">
+              <svg viewBox="0 0 200 200" role="img" aria-label="Coffee cup illustration">
+                <circle cx="100" cy="100" r="98" fill="none" stroke="currentColor" stroke-width="2" />
+                <path
+                  d="M60 90h70c6 0 10 4 10 10v25c0 10-8 18-18 18H78c-10 0-18-8-18-18V100c0-6 4-10 10-10z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <path d="M140 100h8c10 0 18 8 18 18s-8 18-18 18h-8" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M80 70c-6-8 6-14 0-22" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M110 70c-6-8 6-14 0-22" fill="none" stroke="currentColor" stroke-width="2" />
+              </svg>
+              <p>Quiet corners, warm light.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip">
+        <div class="container feature-grid">
+          <div class="feature">
+            <h3>Small-batch roasting</h3>
+            <p>Single-origin beans rotated weekly for fresh, balanced cups.</p>
+          </div>
+          <div class="feature">
+            <h3>Fresh pastry case</h3>
+            <p>Butter-forward croissants baked each morning.</p>
+          </div>
+          <div class="feature">
+            <h3>Community-first</h3>
+            <p>Study-friendly seating, warm lighting, and soft playlists.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu" id="menu">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Menu</p>
+            <h2>Espresso classics at Zee's Cafe.</h2>
+            <p>Prices in AED. Send your prices and I’ll update them.</p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <h3>Espresso Bar</h3>
+              <ul>
+                <li class="menu-item" data-id="espresso-single" data-name="Espresso (single)" data-price="600">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Espresso (single)</span>
+                    <span class="menu-item-price">AED 6</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="double-espresso" data-name="Double espresso" data-price="800">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Double espresso</span>
+                    <span class="menu-item-price">AED 8</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="americano" data-name="Americano" data-price="1000">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Americano</span>
+                    <span class="menu-item-price">AED 10</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="macchiato" data-name="Macchiato" data-price="800">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Macchiato</span>
+                    <span class="menu-item-price">AED 8</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="cortado" data-name="Cortado" data-price="1600">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Cortado</span>
+                    <span class="menu-item-price">AED 16</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="cappuccino" data-name="Cappuccino" data-price="1600">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Cappuccino</span>
+                    <span class="menu-item-price">AED 16</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="flat-white" data-name="Flat white" data-price="1600">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Flat white</span>
+                    <span class="menu-item-price">AED 16</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="latte" data-name="Latte" data-price="1600">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Latte</span>
+                    <span class="menu-item-price">AED 16</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+                <li class="menu-item" data-id="spanish-latte" data-name="Spanish latte" data-price="2000">
+                  <div class="menu-item-info">
+                    <span class="menu-item-name">Spanish latte</span>
+                    <span class="menu-item-price">AED 20</span>
+                  </div>
+                  <button class="btn btn-ghost btn-small add-btn" type="button">Add</button>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">About</p>
+            <h2>Built for slow moments and good conversation.</h2>
+            <p>
+              We started Zee's Cafe to make a space that feels like a soft pause in the
+              day. Everything we serve is made with ingredients we love, from locally
+              roasted beans to small-batch syrups.
+            </p>
+            <p>
+              Bring your laptop, meet a friend, or grab a quick cup on your commute. Our
+              team is always happy to dial in a new coffee or suggest a pastry pairing.
+            </p>
+          </div>
+          <div class="about-panel">
+            <div>
+              <h3>What we value</h3>
+              <ul>
+                <li>Careful sourcing from trusted roasters.</li>
+                <li>Handcrafted drinks with seasonal flavors.</li>
+                <li>A cozy space with warm lighting and soft playlists.</li>
+              </ul>
+            </div>
+            <div class="about-cta">
+              <span>Need catering?</span>
+              <a class="btn btn-ghost" href="mailto:hello@zeescafe.com">Ask us about trays</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="order" id="order">
+        <div class="container order-grid">
+          <div class="order-copy">
+            <p class="eyebrow">Order</p>
+            <h2>Pickup orders, sent on WhatsApp.</h2>
+            <p>
+              Add drinks to your cart, enter your name and phone, and we’ll open WhatsApp
+              with your order ready to send. Pickup only — we’ll have everything ready at the bar.
+            </p>
+            <div class="order-points">
+              <div>
+                <span class="highlight-title">Pickup only</span>
+                <span class="highlight-text">Collect at the counter</span>
+              </div>
+              <div>
+                <span class="highlight-title">WhatsApp order</span>
+                <span class="highlight-text">We receive your message</span>
+              </div>
+            </div>
+          </div>
+          <div class="order-panel">
+            <div class="cart-card">
+              <div class="cart-head">
+                <h3>Your Cart</h3>
+                <span class="cart-count" id="cartCount">0 items</span>
+              </div>
+              <div class="cart-items" id="cartItems"></div>
+              <div class="cart-summary">
+                <span>Total</span>
+                <strong id="cartTotal">AED 0</strong>
+              </div>
+            </div>
+            <form class="checkout-form" id="checkoutForm">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="phone" placeholder="+971 50 000 0000" required />
+              </label>
+              <button class="btn btn-primary" type="submit" id="checkoutButton">Send order on WhatsApp</button>
+              <p class="form-note">Pickup only. WhatsApp will open with your order message.</p>
+              <p class="form-error" id="formError" role="alert"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-card">
+            <p class="eyebrow">Contact</p>
+            <h2>Come say hello.</h2>
+            <p>Al Salamah 2, Umm Al Quwain, UAE</p>
+            <p>(000) 000-0000</p>
+            <p>hello@zeescafe.com</p>
+            <div class="hours">
+              <div>
+                <span>Mon – Fri</span>
+                <strong>7:00 AM – 6:00 PM</strong>
+              </div>
+              <div>
+                <span>Sat – Sun</span>
+                <strong>8:00 AM – 4:00 PM</strong>
+              </div>
+            </div>
+            <a class="btn btn-primary" href="https://maps.app.goo.gl/8QR64DmDbTE5DhTY8">Open in Maps</a>
+          </div>
+          <div class="contact-map">
+            <div class="map-overlay">
+              <h3>Find your new favorite table.</h3>
+              <p>Plenty of outlets, warm lighting, and soft jazz on weekends.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <span class="brand-text">Zee's Cafe</span>
+          <p>Crafted with care in your neighborhood.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#menu">Menu</a>
+          <a href="#about">About</a>
+          <a href="#order">Order</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-note">© 2026 Zee's Cafe. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
